@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="345" viewBox="0 0 960 345" role="img" aria-labelledby="title description">
+<title id="title">Spare margin by split and direction</title>
+<desc id="description">Spare optical margin after reserve, for two synthetic fibre designs.</desc>
+<rect width="960" height="345" rx="16" fill="#0D2336"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="42.00" font-size="15" fill="#5DE0C3" text-anchor="start" font-weight="700">FIBRE  /  SYNTHETIC DESIGN</text>
+<text x="38.00" y="81.00" font-size="28" fill="#F2F8FC" text-anchor="start" font-weight="700">Spare margin after 3.00 dB reserve</text>
+<line x1="256.00" y1="106.00" x2="256.00" y2="293.00" stroke="#2D475A" stroke-width="1"/>
+<text x="256.00" y="321.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">-4 dB</text>
+<line x1="407.00" y1="106.00" x2="407.00" y2="293.00" stroke="#2D475A" stroke-width="1"/>
+<text x="407.00" y="321.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">-2 dB</text>
+<line x1="558.00" y1="106.00" x2="558.00" y2="293.00" stroke="#B3C9D7" stroke-width="1"/>
+<text x="558.00" y="321.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">0 dB</text>
+<line x1="709.00" y1="106.00" x2="709.00" y2="293.00" stroke="#2D475A" stroke-width="1"/>
+<text x="709.00" y="321.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">2 dB</text>
+<line x1="860.00" y1="106.00" x2="860.00" y2="293.00" stroke="#2D475A" stroke-width="1"/>
+<text x="860.00" y="321.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">4 dB</text>
+<text x="38.00" y="138.00" font-size="18" fill="#F2F8FC" text-anchor="start" font-weight="700">1:32</text>
+<text x="100.00" y="138.00" font-size="17" fill="#B3C9D7" text-anchor="start" font-weight="400">Downstream</text>
+<line x1="558.00" y1="132.00" x2="799.60" y2="132.00" stroke="#5DE0C3" stroke-width="17"/>
+<text x="811.60" y="138.00" font-size="17" fill="#5DE0C3" text-anchor="start" font-weight="700">+3.20</text>
+<text x="38.00" y="184.00" font-size="18" fill="#F2F8FC" text-anchor="start" font-weight="700">1:32</text>
+<text x="100.00" y="184.00" font-size="17" fill="#B3C9D7" text-anchor="start" font-weight="400">Upstream</text>
+<line x1="558.00" y1="178.00" x2="633.50" y2="178.00" stroke="#5DE0C3" stroke-width="17"/>
+<text x="645.50" y="184.00" font-size="17" fill="#5DE0C3" text-anchor="start" font-weight="700">+1.00</text>
+<text x="38.00" y="230.00" font-size="18" fill="#F2F8FC" text-anchor="start" font-weight="700">1:64</text>
+<text x="100.00" y="230.00" font-size="17" fill="#B3C9D7" text-anchor="start" font-weight="400">Downstream</text>
+<line x1="558.00" y1="224.00" x2="573.10" y2="224.00" stroke="#5DE0C3" stroke-width="17"/>
+<text x="585.10" y="230.00" font-size="17" fill="#5DE0C3" text-anchor="start" font-weight="700">+0.20</text>
+<text x="38.00" y="276.00" font-size="18" fill="#F2F8FC" text-anchor="start" font-weight="700">1:64</text>
+<text x="100.00" y="276.00" font-size="17" fill="#B3C9D7" text-anchor="start" font-weight="400">Upstream</text>
+<line x1="558.00" y1="270.00" x2="407.00" y2="270.00" stroke="#FFB477" stroke-width="17"/>
+<text x="395.00" y="276.00" font-size="17" fill="#FFB477" text-anchor="end" font-weight="700">-2.00</text>
+</g>
+</svg>

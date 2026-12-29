@@ -1,0 +1,5 @@
+prefix,next_hop,distance,depends_on
+198.51.100.0/24,wan-a,1,wan-a
+198.51.100.0/24,wan-b,200,wan-b
+198.51.100.0/24,discard,250,always
+0.0.0.0/0,internet,1,internet

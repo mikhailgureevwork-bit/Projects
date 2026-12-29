@@ -1,0 +1,17 @@
+groups:
+  - name: iot-demo
+    rules:
+      - alert: DemoScrapeFailed
+        expr: up{job="iot-demo"} == 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: 'Cannot scrape {{ $labels.instance }}'
+      - alert: DemoLinkDown
+        expr: (lab_link_up{job="iot-demo"} == 0) and on(job, instance) (up{job="iot-demo"} == 1)
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: '{{ $labels.link }} reports down on {{ $labels.instance }}'

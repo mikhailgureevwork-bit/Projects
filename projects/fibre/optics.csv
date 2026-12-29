@@ -1,0 +1,3 @@
+direction,wavelength_nm,fibre_min_db_km,fibre_max_db_km,tx_min_dbm,tx_max_dbm,sensitivity_dbm,overload_dbm
+Downstream,1490,0.20,0.25,2,5,-27,-8
+Upstream,1310,0.30,0.35,1,4,-27,-8

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="356" viewBox="0 0 960 356" role="img" aria-labelledby="title description">
+<title id="title">RTP interarrival jitter</title>
+<desc id="description">Estimated jitter by packet arrival index, comparing two synthetic voice streams.</desc>
+<rect width="960" height="356" rx="16" fill="#0D2336"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="38.00" y="42.00" font-size="15" fill="#5DE0C3" text-anchor="start" font-weight="700">VOICE  /  SYNTHETIC RTP</text>
+<text x="38.00" y="80.00" font-size="30" fill="#F2F8FC" text-anchor="start" font-weight="700">Interarrival jitter</text>
+<line x1="515.00" y1="47.00" x2="539.00" y2="47.00" stroke="#5DE0C3" stroke-width="4"/>
+<text x="548.00" y="53.00" font-size="18" fill="#F2F8FC" text-anchor="start" font-weight="400">Baseline</text>
+<text x="548.00" y="80.00" font-size="16" fill="#B3C9D7" text-anchor="start" font-weight="400">Peak 1.45 ms</text>
+<line x1="722.00" y1="47.00" x2="746.00" y2="47.00" stroke="#FFB477" stroke-width="4"/>
+<text x="755.00" y="53.00" font-size="18" fill="#F2F8FC" text-anchor="start" font-weight="400">Impaired</text>
+<text x="755.00" y="80.00" font-size="16" fill="#B3C9D7" text-anchor="start" font-weight="400">Peak 7.79 ms</text>
+<text x="77.00" y="288.00" font-size="15" fill="#B3C9D7" text-anchor="end" font-weight="400">0 ms</text>
+<line x1="94.00" y1="282.00" x2="917.00" y2="282.00" stroke="#2D475A" stroke-width="1"/>
+<text x="77.00" y="246.00" font-size="15" fill="#B3C9D7" text-anchor="end" font-weight="400">2 ms</text>
+<line x1="94.00" y1="240.00" x2="917.00" y2="240.00" stroke="#2D475A" stroke-width="1"/>
+<text x="77.00" y="204.00" font-size="15" fill="#B3C9D7" text-anchor="end" font-weight="400">4 ms</text>
+<line x1="94.00" y1="198.00" x2="917.00" y2="198.00" stroke="#2D475A" stroke-width="1"/>
+<text x="77.00" y="162.00" font-size="15" fill="#B3C9D7" text-anchor="end" font-weight="400">6 ms</text>
+<line x1="94.00" y1="156.00" x2="917.00" y2="156.00" stroke="#2D475A" stroke-width="1"/>
+<text x="77.00" y="120.00" font-size="15" fill="#B3C9D7" text-anchor="end" font-weight="400">8 ms</text>
+<line x1="94.00" y1="114.00" x2="917.00" y2="114.00" stroke="#2D475A" stroke-width="1"/>
+<text x="94.00" y="308.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">1</text>
+<text x="245.16" y="308.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">10</text>
+<text x="413.12" y="308.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">20</text>
+<text x="581.08" y="308.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">30</text>
+<text x="749.04" y="308.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">40</text>
+<text x="917.00" y="308.00" font-size="15" fill="#B3C9D7" text-anchor="middle" font-weight="400">50</text>
+<text x="504.00" y="337.00" font-size="16" fill="#B3C9D7" text-anchor="middle" font-weight="400">Packet arrival number</text>
+<polyline points="94.00,282.00 110.80,280.69 127.59,278.14 144.39,277.07 161.18,274.76 177.98,271.27 194.78,270.63 211.57,271.34 228.37,270.69 245.16,268.78 261.96,268.29 278.76,266.52 295.55,263.55 312.35,263.39 329.14,264.55 345.94,264.33 362.73,262.81 379.53,262.70 396.33,261.28 413.12,258.64 429.92,258.79 446.71,260.24 463.51,260.28 480.31,259.02 497.10,259.14 513.90,257.94 530.69,255.51 547.49,255.85 564.29,257.49 581.08,257.71 597.88,256.60 614.67,256.88 631.47,255.82 648.27,253.52 665.06,253.99 681.86,255.74 698.65,256.07 715.45,255.06 732.24,255.43 749.04,254.47 765.84,252.25 782.63,252.80 799.43,254.62 816.22,255.02 833.02,254.08 849.82,254.52 866.61,253.61 883.41,251.45 900.20,252.04 917.00,253.91" fill="none" stroke="#5DE0C3" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="883.41" cy="251.45" r="5" fill="#5DE0C3" stroke="#0D2336" stroke-width="2"/>
+<polyline points="94.00,282.00 110.80,280.69 127.59,278.14 144.39,277.07 161.18,274.76 177.98,271.27 194.78,270.63 211.57,271.34 228.37,270.69 245.16,268.78 261.96,263.04 278.76,240.60 295.55,222.19 312.35,206.24 329.14,191.29 345.94,191.71 362.73,151.41 379.53,129.39 396.33,134.99 413.12,138.92 429.92,134.74 446.71,122.95 463.51,118.45 480.31,123.42 497.10,125.46 513.90,133.93 530.69,141.87 547.49,150.63 564.29,157.53 581.08,162.68 597.88,153.08 614.67,145.38 631.47,148.67 648.27,153.07 665.06,157.19 681.86,155.80 698.65,154.50 715.45,151.97 732.24,152.22 749.04,143.27 765.84,133.57 782.63,141.53 799.43,150.31 816.22,157.23 833.02,162.40 849.82,168.56 866.61,173.03 883.41,175.90 900.20,181.22 917.00,187.52" fill="none" stroke="#FFB477" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="463.51" cy="118.45" r="5" fill="#FFB477" stroke="#0D2336" stroke-width="2"/>
+</g>
+</svg>

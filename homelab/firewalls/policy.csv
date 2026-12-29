@@ -1,0 +1,9 @@
+rule,source,destination,protocol,port,action
+M01,monitor,lab,tcp,9100,allow
+D01,lab,resolver,udp,53,allow
+D02,lab,resolver,tcp,53,allow
+D03,personal,resolver,udp,53,allow
+D04,personal,resolver,tcp,53,allow
+A01,personal,lab,tcp,22,allow
+B01,lab,personal,*,*,deny
+B02,personal,lab,*,*,deny

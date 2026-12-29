@@ -1,0 +1,16 @@
+source,destination,protocol,port,expected
+monitor,lab,tcp,9100,allow
+monitor,lab,udp,9100,deny
+monitor,lab,tcp,22,deny
+lab,monitor,tcp,9090,deny
+lab,personal,tcp,445,deny
+lab,personal,udp,53,deny
+personal,lab,tcp,22,allow
+personal,lab,tcp,443,deny
+lab,resolver,tcp,53,allow
+lab,resolver,udp,53,allow
+personal,resolver,tcp,53,allow
+personal,resolver,udp,53,allow
+lab,resolver,tcp,443,deny
+outside,personal,tcp,3389,deny
+outside,lab,tcp,9100,deny

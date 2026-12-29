@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="255" viewBox="0 0 960 255" role="img" aria-labelledby="title description">
+  <title id="title">Prometheus collection from a Raspberry Pi home lab</title>
+  <desc id="description">All three targets were up in one snapshot. The C891 took 147.5 milliseconds, node exporter took 212.7 milliseconds and Prometheus took 29.11 milliseconds to scrape.</desc>
+  <rect width="960" height="255" rx="16" fill="#0D2336"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <g fill="#5DE0C3" font-size="15" font-weight="700">
+      <text x="38" y="39">HOME LAB  /  PROMETHEUS</text>
+      <text x="920" y="39" text-anchor="end">3 OF 3 TARGETS UP</text>
+    </g>
+    <text x="38" y="80" fill="#F2F8FC" font-size="29" font-weight="700">Scrape duration</text>
+    <text x="920" y="80" fill="#B3C9D7" font-size="17" text-anchor="end">Single observation per target</text>
+    <g font-size="19" fill="#F2F8FC">
+      <text x="38" y="129">Cisco C891</text>
+      <text x="38" y="174">Raspberry Pi</text>
+      <text x="38" y="219">Prometheus</text>
+    </g>
+    <path d="M205 122H765 M205 167H765 M205 212H765" stroke-width="14" stroke="#2D475A"/>
+    <path d="M205 122H535.4 M205 167H681.448 M205 212H270.2064" stroke-width="14" stroke="#5DE0C3"/>
+    <g font-size="19" fill="#F2F8FC" font-weight="700" text-anchor="end">
+      <text x="920" y="129">147.5 ms</text>
+      <text x="920" y="174">212.7 ms</text>
+      <text x="920" y="219">29.11 ms</text>
+    </g>
+  </g>
+</svg>
