@@ -1,0 +1,27 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep local monitoring data and credentials out of the public examples
+demo-data/
+data/
+.env
+.env.*
+private/
+snmp.yml
+snmp.yaml
+*.key
+*.pem
+*.pcap
+*.pcapng
+*.log
+*.cfg
+*.conf
+*.bak
+*.sqlite*
